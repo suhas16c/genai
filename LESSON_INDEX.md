@@ -13,17 +13,17 @@ START
   ↓
 00_Setup.ipynb
   ↓
-Lesson_1_Introduction_to_GenAI.ipynb
+Lesson_3_Introduction_to_GenAI.ipynb
   ↓
-Lesson_2_Prompting_and_LangChain.ipynb
+Lesson_4_Prompting_and_LangChain.ipynb
   ↓
-Lesson_3_Introduction_to_RAG.ipynb
+Lesson_5_Introduction_to_RAG.ipynb
   ↓
-Lesson_4_Advanced_RAG_and_Finetuning.ipynb
+Lesson_6_Advanced_RAG_and_Finetuning.ipynb
   ↓
-Lesson_5_Responsible_AI.ipynb
+Lesson_7_Responsible_AI.ipynb
   ↓
-Lesson_6_Proof_of_Concept.ipynb
+Lesson_8_Proof_of_Concept.ipynb
   ↓
 COMPLETION ✅
 ```
@@ -42,11 +42,11 @@ COMPLETION ✅
 1. Run the dependency installation cell
 2. Run the API key verification cell
 3. Read the course overview
-4. Move to Lesson 1
+4. Move to Lesson 3
 
 ---
 
-### Lesson_1_Introduction_to_GenAI.ipynb
+### Lesson_3_Introduction_to_GenAI.ipynb
 **Duration:** 30-45 minutes  
 **Prerequisites:** 00_Setup.ipynb  
 **Topics:**
@@ -64,15 +64,15 @@ COMPLETION ✅
 - Parameter tuning (temperature, max_tokens)
 
 **What You'll Build:**
-- Call GPT-3.5-turbo for text generation
+- Call GPT-4o for text generation
 - Call Claude for comparison
 - Experiment with temperature settings
 
 ---
 
-### Lesson_2_Prompting_and_LangChain.ipynb
+### Lesson_4_Prompting_and_LangChain.ipynb
 **Duration:** 45-60 minutes  
-**Prerequisites:** Lesson 1  
+**Prerequisites:** Lesson 3  
 **Topics:**
 - Prompt engineering best practices
 - Writing effective prompts
@@ -95,9 +95,9 @@ COMPLETION ✅
 
 ---
 
-### Lesson_3_Introduction_to_RAG.ipynb
+### Lesson_5_Introduction_to_RAG.ipynb
 **Duration:** 60-75 minutes  
-**Prerequisites:** Lesson 2  
+**Prerequisites:** Lesson 4  
 **Topics:**
 - What is RAG? (Retrieval-Augmented Generation)
 - Vector databases and embeddings
@@ -122,9 +122,9 @@ COMPLETION ✅
 
 ---
 
-### Lesson_4_Advanced_RAG_and_Finetuning.ipynb
+### Lesson_6_Advanced_RAG_and_Finetuning.ipynb
 **Duration:** 75-90 minutes  
-**Prerequisites:** Lesson 3  
+**Prerequisites:** Lesson 5  
 **Topics:**
 - Query expansion for better retrieval
 - Metadata filtering and re-ranking
@@ -149,9 +149,9 @@ COMPLETION ✅
 
 ---
 
-### Lesson_5_Responsible_AI.ipynb
+### Lesson_7_Responsible_AI.ipynb
 **Duration:** 60-75 minutes  
-**Prerequisites:** Lesson 4  
+**Prerequisites:** Lesson 6  
 **Topics:**
 - Input validation and security
 - Preventing prompt injection attacks
@@ -178,7 +178,7 @@ COMPLETION ✅
 
 ---
 
-### Lesson_6_Proof_of_Concept.ipynb
+### Lesson_8_Proof_of_Concept.ipynb
 **Duration:** 90-120 minutes  
 **Prerequisites:** All previous lessons  
 **Topics:**
@@ -213,32 +213,32 @@ The **Intelligent Document Q&A System** combining:
 
 By the end of this course, you'll be able to:
 
-**After Lesson 1:**
+**After Lesson 3:**
 - [ ] Explain how language models work
 - [ ] Use OpenAI and Claude APIs
 - [ ] Understand and adjust model parameters
 
-**After Lesson 2:**
+**After Lesson 4:**
 - [ ] Write effective prompts
 - [ ] Use LangChain for composable AI
 - [ ] Build multi-step reasoning chains
 
-**After Lesson 3:**
+**After Lesson 5:**
 - [ ] Implement retrieval-augmented generation
 - [ ] Create vector databases
 - [ ] Build fact-grounded Q&A systems
 
-**After Lesson 4:**
+**After Lesson 6:**
 - [ ] Apply advanced RAG techniques
 - [ ] Prepare data for fine-tuning
 - [ ] Understand model adaptation
 
-**After Lesson 5:**
+**After Lesson 7:**
 - [ ] Build secure AI systems
 - [ ] Implement guardrails
 - [ ] Monitor for safety and compliance
 
-**After Lesson 6:**
+**After Lesson 8:**
 - [ ] Design complete AI systems
 - [ ] Integrate all course concepts
 - [ ] Deploy production-ready applications
@@ -263,34 +263,34 @@ By the end of this course, you'll be able to:
 
 ### For Corporate Training
 1. Lessons can be combined (2 per session)
-2. Focus on Lesson 6 for practical application
+2. Focus on Lesson 8 for practical application
 3. Customize examples with internal data
-4. Emphasize Lesson 5 (Responsible AI)
+4. Emphasize Lesson 7 (Responsible AI)
 
 ---
 
 ## 🔄 Course Progression
 
 ```
-FOUNDATIONS (Lessons 1-2)
+FOUNDATIONS (Lessons 3-4)
 ├─ Understand LLMs
 ├─ Learn APIs
 ├─ Master prompting
 └─ Use LangChain
 
-TECHNICAL DEPTH (Lessons 3-4)
+TECHNICAL DEPTH (Lessons 5-6)
 ├─ Build RAG systems
 ├─ Advanced retrieval
 ├─ Model adaptation
 └─ Production optimization
 
-PRODUCTION READINESS (Lesson 5)
+PRODUCTION READINESS (Lesson 7)
 ├─ Security & validation
 ├─ Compliance & auditing
 ├─ Responsible practices
 └─ System monitoring
 
-INTEGRATION (Lesson 6)
+INTEGRATION (Lesson 8)
 ├─ Complete architecture
 ├─ Real-world application
 ├─ Testing & validation
