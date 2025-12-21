@@ -10,7 +10,7 @@
    ```
 3. **Open `00_Setup.ipynb`** in Jupyter/VS Code
 4. **Run setup cells** to install dependencies
-5. **Start with Lesson 1!**
+5. **Start with Lesson 3!**
 
 ---
 
@@ -19,17 +19,17 @@
 ```
 00_Setup.ipynb
     ↓
-Lesson_1_Introduction_to_GenAI.ipynb
+Lesson_3_Introduction_to_GenAI.ipynb
     ↓
-Lesson_2_Prompting_and_LangChain.ipynb
+Lesson_4_Prompting_and_LangChain.ipynb
     ↓
-Lesson_3_Introduction_to_RAG.ipynb
+Lesson_5_Introduction_to_RAG.ipynb
     ↓
-Lesson_4_Advanced_RAG_and_Finetuning.ipynb
+Lesson_6_Advanced_RAG_and_Finetuning.ipynb
     ↓
-Lesson_5_Responsible_AI.ipynb
+Lesson_7_Responsible_AI.ipynb
     ↓
-Lesson_6_Proof_of_Concept.ipynb
+Lesson_8_Proof_of_Concept.ipynb
 ```
 
 ---
@@ -38,12 +38,12 @@ Lesson_6_Proof_of_Concept.ipynb
 
 | Lesson | Topic | Time |
 |--------|-------|------|
-| 1 | GenAI Fundamentals | 45 min |
-| 2 | Prompting & LangChain | 60 min |
-| 3 | RAG Basics | 75 min |
-| 4 | Advanced RAG & Fine-tuning | 90 min |
-| 5 | Responsible AI | 75 min |
-| 6 | Proof of Concept | 120 min |
+| 3 | GenAI Fundamentals | 45 min |
+| 4 | Prompting & LangChain | 60 min |
+| 5 | RAG Basics | 75 min |
+| 6 | Advanced RAG & Fine-tuning | 90 min |
+| 7 | Responsible AI | 75 min |
+| 8 | Proof of Concept | 120 min |
 
 **Total: ~6-8 hours**
 

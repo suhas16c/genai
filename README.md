@@ -9,12 +9,12 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 ```
 📁 Course Files:
 ├── 00_Setup.ipynb                              (⭐ START HERE - Setup & Overview)
-├── Lesson_1_Introduction_to_GenAI.ipynb        (GenAI fundamentals)
-├── Lesson_2_Prompting_and_LangChain.ipynb      (Prompt engineering & LangChain)
-├── Lesson_3_Introduction_to_RAG.ipynb          (RAG basics)
-├── Lesson_4_Advanced_RAG_and_Finetuning.ipynb  (Advanced techniques)
-├── Lesson_5_Responsible_AI.ipynb               (Safety & compliance)
-├── Lesson_6_Proof_of_Concept.ipynb             (Capstone project)
+├── Lesson_3_Introduction_to_GenAI.ipynb        (GenAI fundamentals)
+├── Lesson_4_Prompting_and_LangChain.ipynb      (Prompt engineering & LangChain)
+├── Lesson_5_Introduction_to_RAG.ipynb          (RAG basics)
+├── Lesson_6_Advanced_RAG_and_Finetuning.ipynb  (Advanced techniques)
+├── Lesson_7_Responsible_AI.ipynb               (Safety & compliance)
+├── Lesson_8_Proof_of_Concept.ipynb             (Capstone project)
 ├── .env.example                                 (API key template)
 ├── SETUP_GUIDE.md                               (Detailed setup instructions)
 ├── requirements.txt                             (Python dependencies)
@@ -30,27 +30,27 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 
 ## Course Curriculum
 
-### 📚 Lesson 1: Introduction to Generative AI
+### 📚 Lesson 3: Introduction to Generative AI
 - What is GenAI and how does it work?
 - Understanding Language Models and tokens
 - Working with OpenAI and Claude APIs
 - Your first API calls
 
-### 📚 Lesson 2: Introduction to Prompting and LangChain
+### 📚 Lesson 4: Introduction to Prompting and LangChain
 - Prompt engineering best practices
 - Specific vs. vague prompts
 - Role-based prompting
 - Introduction to LangChain framework
 - Building composable chains
 
-### 📚 Lesson 3: Introduction to RAG
+### 📚 Lesson 5: Introduction to RAG
 - What is Retrieval-Augmented Generation?
 - Vector databases and embeddings
 - Document chunking and retrieval
 - Building a Q&A system grounded in facts
 - Advantages of RAG
 
-### 📚 Lesson 4: Advanced RAG and Fine-tuning
+### 📚 Lesson 6: Advanced RAG and Fine-tuning
 - Query expansion techniques
 - Metadata filtering and re-ranking
 - Hierarchical retrieval
@@ -58,7 +58,7 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 - Training data preparation (JSONL format)
 - Fine-tuning best practices
 
-### 📚 Lesson 5: Responsible AI in Code
+### 📚 Lesson 7: Responsible AI in Code
 - Bias, fairness, and transparency
 - Handling hallucinations
 - Privacy and data protection
@@ -67,7 +67,7 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 - Audit logging for compliance
 - Practical code patterns
 
-### 📚 Lesson 6: Proof of Concept
+### 📚 Lesson 8: Proof of Concept
 - Intelligent Document Q&A System
 - Combining all course concepts
 - Complete system architecture
@@ -108,7 +108,7 @@ jupyter notebook GenAI_Agents_Course.ipynb
 ### 3. Run the Course
 Execute cells in order (1 through 6):
 - Setup cells (install packages, configure API keys)
-- Lesson 1-6 cells
+- Lesson 3-8 cells
 - Each lesson builds on the previous
 
 ## What You'll Learn
@@ -145,8 +145,8 @@ APAC-AISA1/
 ## API Models Used
 
 - **OpenAI**: GPT-3.5-turbo (lessons 1, 2, 4, 5, 6)
-- **Anthropic**: Claude 3.5 Sonnet (lesson 1)
-- **Embeddings**: OpenAI text-embedding-3-small (lesson 3, 6)
+- **Anthropic**: Claude 3.5 Sonnet (lesson 3)
+- **Embeddings**: OpenAI text-embedding-3-small (lesson 5, 8)
 
 ## Cost Breakdown
 
@@ -224,4 +224,4 @@ This course material is provided as-is for educational purposes.
 
 **Happy Learning! 🎓**
 
-Start with Lesson 1 and progress through Lesson 6 to master GenAI development.
+Start with Lesson 3 and progress through Lesson 8 to master GenAI development.

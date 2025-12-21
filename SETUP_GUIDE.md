@@ -146,12 +146,12 @@ If you encounter issues:
 
 **Recommended sequence:**
 1. Run setup cells
-2. Complete Lesson 1 (GenAI Fundamentals)
-3. Complete Lesson 2 (Prompting & LangChain)
-4. Complete Lesson 3 (RAG Basics)
-5. Complete Lesson 4 (Advanced RAG)
-6. Complete Lesson 5 (Responsible AI)
-7. Complete Lesson 6 (Proof of Concept)
+2. Complete Lesson 3 (GenAI Fundamentals)
+3. Complete Lesson 4 (Prompting & LangChain)
+4. Complete Lesson 5 (RAG Basics)
+5. Complete Lesson 6 (Advanced RAG)
+6. Complete Lesson 7 (Responsible AI)
+7. Complete Lesson 8 (Proof of Concept)
 
 Each lesson builds on previous ones, so complete them in order.
 
