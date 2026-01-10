@@ -224,78 +224,37 @@ By the end of this course, you'll be able to:
 - [ ] Build multi-step reasoning chains
 
 **After Lesson 5:**
+- [ ] Understand Finetuning
 - [ ] Implement retrieval-augmented generation
-- [ ] Create vector databases
-- [ ] Build fact-grounded Q&A systems
+
 
 **After Lesson 6:**
-- [ ] Apply advanced RAG techniques
-- [ ] Prepare data for fine-tuning
-- [ ] Understand model adaptation
+- [ ] Apply advanced chunking techniques 
+- [ ] Understand vector embeddings
+- [ ] Advanced RAG with Vector Search
 
 **After Lesson 7:**
 - [ ] Build secure AI systems
+- [ ] Understand layres or mitigations
 - [ ] Implement guardrails
-- [ ] Monitor for safety and compliance
 
 **After Lesson 8:**
-- [ ] Design complete AI systems
-- [ ] Integrate all course concepts
-- [ ] Deploy production-ready applications
+- [ ] Design a complete GenAI system
+- [ ] Integrate all course concepts so far
+- [ ] Build a GenAI POC application
 
 ---
 
 ## 📝 How to Use This Course
 
-### For Self-Study
 1. Start with 00_Setup.ipynb
 2. Complete each lesson sequentially
+3. Review the course slides in parallel with code execution
 3. Run all code cells
 4. Try variations and experiments
 5. Take notes on key concepts
 
-### For Classroom Teaching
-1. Each lesson is approximately 1 hour
-2. Can be delivered as one per session
-3. Encourage hands-on coding
-4. Students should modify examples
-5. Assign small projects between lessons
 
-### For Corporate Training
-1. Lessons can be combined (2 per session)
-2. Focus on Lesson 8 for practical application
-3. Customize examples with internal data
-4. Emphasize Lesson 7 (Responsible AI)
-
----
-
-## 🔄 Course Progression
-
-```
-FOUNDATIONS (Lessons 3-4)
-├─ Understand LLMs
-├─ Learn APIs
-├─ Master prompting
-└─ Use LangChain
-
-TECHNICAL DEPTH (Lessons 5-6)
-├─ Build RAG systems
-├─ Advanced retrieval
-├─ Model adaptation
-└─ Production optimization
-
-PRODUCTION READINESS (Lesson 7)
-├─ Security & validation
-├─ Compliance & auditing
-├─ Responsible practices
-└─ System monitoring
-
-INTEGRATION (Lesson 8)
-├─ Complete architecture
-├─ Real-world application
-├─ Testing & validation
-└─ Deployment readiness
-```
 
 ---
 
@@ -335,22 +294,24 @@ INTEGRATION (Lesson 8)
 
 **Immediate:**
 - Review all lessons
-- Run code locally
+- Run code locally or on GitHub Codespaces
 - Experiment with variations
 
 **Short-term:**
-- Deploy a Q&A service
+- Deploy a POC service
 - Fine-tune a model
-- Implement advanced retrieval
+- Experiment with Advanced RAG
+
 
 **Medium-term:**
 - Build production systems
 - Optimize performance
 - Add monitoring/alerting
+- Experiment with Agentic AI systems
 
 **Long-term:**
 - Contribute to open source
-- Build AI products
+- Build a portfolio of AI solutions
 - Pursue specializations
 
 ---
@@ -360,7 +321,7 @@ INTEGRATION (Lesson 8)
 If you encounter issues:
 1. Check SETUP_GUIDE.md
 2. Review the error message carefully
-3. Check course discussion forum
+3. Check course discussion forum on Discord or GC
 4. Search previous Q&A
 5. Ask with full error details
 
