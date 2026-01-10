@@ -39,8 +39,8 @@ Lesson_8_Proof_of_Concept.ipynb
 |--------|-------|------|
 | 3 | GenAI Fundamentals | 45 min |
 | 4 | Prompting & LangChain | 60 min |
-| 5 | RAG Basics | 75 min |
-| 6 | Advanced RAG & Fine-tuning | 90 min |
+| 5 | FineTuning & RAG Basics | 75 min |
+| 6 | Advanced RAG | 90 min |
 | 7 | Responsible AI | 75 min |
 | 8 | Proof of Concept | 120 min |
 

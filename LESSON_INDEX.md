@@ -96,23 +96,25 @@ COMPLETION ✅
 **Duration:** 60-75 minutes  
 **Prerequisites:** Lesson 4  
 **Topics:**
+- Introduction to Fine-tuning
+- Training data preparation
+- JSONL format for training
+- Fine-tuning best practices
 - What is RAG? (Retrieval-Augmented Generation)
-- Vector databases and embeddings
-- Document chunking strategies
-- Similarity search
-- Building a fact-grounded Q&A system
-- Why RAG solves hallucination problems
+- Basic RAG architecture
 
 **Key Code Concepts:**
-- CharacterTextSplitter for document chunking
-- OpenAI embeddings
-- Chroma vector database
-- Retriever interface
+- JSONL formatting
+- Training data structure
+- Fine-tuning data validation
 - RAG prompt patterns
+- Retriever basics
 
 **What You'll Build:**
-- Load and chunk documents
-- Create embeddings
+- Prepare training data for fine-tuning
+- Create JSONL formatted data
+- Understand RAG concepts
+- Build a basic RAG system
 - Build a vector store
 - Query and retrieve relevant documents
 - Generate answers grounded in facts
@@ -123,26 +125,27 @@ COMPLETION ✅
 **Duration:** 75-90 minutes  
 **Prerequisites:** Lesson 5  
 **Topics:**
-- Query expansion for better retrieval
+- Document chunking strategies
+- Vector databases and embeddings
+- Similarity search
 - Metadata filtering and re-ranking
 - Hierarchical retrieval patterns
-- Introduction to fine-tuning
-- Training data preparation
-- JSONL format for training
-- Fine-tuning best practices
+- Query expansion for better retrieval
 
 **Key Code Concepts:**
-- Query expansion prompts
+- CharacterTextSplitter for document chunking
+- OpenAI embeddings
+- Chroma vector database
 - Metadata-aware filtering
-- JSON/JSONL formatting
-- Training data structure
-- Fine-tuning data validation
+- Query expansion prompts
+- Retrieval optimization
 
 **What You'll Build:**
+- Implement advanced chunking strategies
+- Create and manage vector databases
 - Expand queries into multiple variations
 - Filter documents by metadata
-- Create JSONL training data
-- Prepare data for fine-tuning job
+- Optimize retrieval patterns
 
 ---
 
