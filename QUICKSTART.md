@@ -3,10 +3,9 @@
 ## 30-Second Setup
 
 1. **Clone or download** the repository
-2. **Create `.env` file** from `.env.example` with your API keys:
+2. **Create `.env` file** from `.env.example` with your API key:
    ```
    OPENAI_API_KEY=sk-...
-   ANTHROPIC_API_KEY=sk-ant-...
    ```
 3. **Open `00_Setup.ipynb`** in Jupyter/VS Code
 4. **Run setup cells** to install dependencies

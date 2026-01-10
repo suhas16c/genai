@@ -33,7 +33,7 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 ### 📚 Lesson 3: Introduction to Generative AI
 - What is GenAI and how does it work?
 - Understanding Language Models and tokens
-- Working with OpenAI and Claude APIs
+- Working with OpenAI APIs
 - Your first API calls
 
 ### 📚 Lesson 4: Introduction to Prompting and LangChain
@@ -79,7 +79,6 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 ### 1. Prerequisites
 - Python 3.8+
 - OpenAI API key
-- Anthropic API key
 - Git (for cloning the repo)
 
 ### 2. Setup (5 minutes)
