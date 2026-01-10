@@ -74,7 +74,6 @@ c:\Users\adeli\Documents\Evoscense\ELVTR\APAC-AISA1\
 ### Lesson 1: Introduction to GenAI (30-45 min)
 ✅ What is Generative AI  
 ✅ OpenAI API calls  
-✅ Claude API calls  
 ✅ Temperature experiments  
 
 ### Lesson 2: Prompting & LangChain (45-60 min)

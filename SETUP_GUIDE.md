@@ -111,14 +111,12 @@ jupyter notebook
 ## Cost Estimates
 
 API calls made by this course are minimal:
-- **OpenAI**: ~$0.01-0.05 for the entire course
-- **Anthropic**: ~$0.01-0.05 for the entire course
+- **OpenAI**: ~$0.10-0.15 for the entire course
 
 Total estimated cost: < $0.20 for complete course
 
 Set up spending limits to avoid surprises:
 - OpenAI: https://platform.openai.com/account/billing/limits
-- Anthropic: Check your console settings
 
 ## Getting Help
 
