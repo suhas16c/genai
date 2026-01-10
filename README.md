@@ -43,20 +43,20 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 - Introduction to LangChain framework
 - Building composable chains
 
-### 📚 Lesson 5: Introduction to RAG
-- What is Retrieval-Augmented Generation?
-- Vector databases and embeddings
-- Document chunking and retrieval
-- Building a Q&A system grounded in facts
-- Advantages of RAG
-
-### 📚 Lesson 6: Advanced RAG and Fine-tuning
-- Query expansion techniques
-- Metadata filtering and re-ranking
-- Hierarchical retrieval
+### 📚 Lesson 5: Introduction to FineTuning and RAG
 - Fine-tuning fundamentals
 - Training data preparation (JSONL format)
 - Fine-tuning best practices
+- What is Retrieval-Augmented Generation?
+- Basic RAG architecture
+
+### 📚 Lesson 6: Advanced RAG
+- Chunking strategies and document preparation
+- Embeddings and vector databases
+- Vector search and similarity matching
+- Query expansion techniques
+- Metadata filtering and re-ranking
+- Hierarchical retrieval
 
 ### 📚 Lesson 7: Responsible AI in Code
 - Bias, fairness, and transparency

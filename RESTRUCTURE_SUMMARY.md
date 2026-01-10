@@ -82,13 +82,13 @@ c:\Users\adeli\Documents\Evoscense\ELVTR\APAC-AISA1\
 ✅ Composable chains  
 ✅ Prompt templates  
 
-### Lesson 3: Introduction to RAG (60-75 min)
+### Lesson 3: Introduction to FineTuning and RAG (60-75 min)
+✅ Fine-tuning fundamentals  
+✅ Training data preparation  
 ✅ RAG concept  
-✅ Vector databases  
-✅ Document chunking  
-✅ Q&A system  
+✅ Basic RAG architecture  
 
-### Lesson 4: Advanced RAG & Fine-tuning (75-90 min)
+### Lesson 4: Advanced RAG (75-90 min)
 ✅ Query expansion  
 ✅ Metadata filtering  
 ✅ Fine-tune data prep  
