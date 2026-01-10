@@ -143,18 +143,16 @@ APAC-AISA1/
 
 ## API Models Used
 
-- **OpenAI**: GPT-3.5-turbo (lessons 1, 2, 4, 5, 6)
-- **Anthropic**: Claude 3.5 Sonnet (lesson 3)
+- **OpenAI**: GPT-4o (lessons 1-6)
 - **Embeddings**: OpenAI text-embedding-3-small (lesson 5, 8)
 
 ## Cost Breakdown
 
 | Component | Estimated Cost |
 |-----------|-----------------|
-| OpenAI GPT-3.5 calls | ~$0.08 |
-| Claude API calls | ~$0.05 |
+| OpenAI GPT-4o calls | ~$0.10 |
 | Embeddings | ~$0.02 |
-| **Total** | **~$0.15** |
+| **Total** | **~$0.12** |
 
 Set API spending limits to stay within budget!
 
@@ -194,7 +192,6 @@ See [SETUP_GUIDE.md](SETUP_GUIDE.md) for detailed troubleshooting.
 ## Useful Resources
 
 - [OpenAI Documentation](https://platform.openai.com/docs)
-- [Anthropic Claude API](https://docs.anthropic.com)
 - [LangChain Documentation](https://python.langchain.com)
 - [Chroma Vector Database](https://www.trychroma.com)
 - [LLM Fundamentals Course](https://github.com/run-llm/llm-from-scratch)

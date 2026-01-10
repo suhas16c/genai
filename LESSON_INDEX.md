@@ -212,7 +212,7 @@ By the end of this course, you'll be able to:
 
 **After Lesson 3:**
 - [ ] Explain how language models work
-- [ ] Use OpenAI and Claude APIs
+- [ ] Use OpenAI APIs
 - [ ] Understand and adjust model parameters
 
 **After Lesson 4:**
@@ -312,7 +312,6 @@ INTEGRATION (Lesson 8)
 
 ### Official Documentation
 - [OpenAI API Docs](https://platform.openai.com/docs)
-- [Anthropic Claude Docs](https://docs.anthropic.com)
 - [LangChain Documentation](https://python.langchain.com)
 - [Chroma Vector DB](https://www.trychroma.com)
 
