@@ -8,23 +8,16 @@ This guide will help you set up your environment to run the GenAI course noteboo
 
 - GitHub account
 - OpenAI API key (https://platform.openai.com/api-keys)
-- Anthropic API key (https://console.anthropic.com/)
 - Python 3.8+ (pre-installed in Codespaces)
 
 ## Quick Start
 
-### 1. Get Your API Keys
+### 1. Get Your API Key
 
 **OpenAI:**
 - Go to https://platform.openai.com/api-keys
 - Create a new API key
 - Copy the key (you can only see it once!)
-
-**Anthropic (Claude):**
-- Go to https://console.anthropic.com/
-- Navigate to API Keys
-- Create a new API key
-- Copy the key
 
 ### 2. Set Up Environment Variables
 
@@ -34,10 +27,9 @@ In GitHub Codespaces or your local environment:
 # Copy the example file
 cp .env.example .env
 
-# Edit the .env file and add your API keys
+# Edit the .env file and add your API key
 # .env file should look like:
 # OPENAI_API_KEY=sk-...
-# ANTHROPIC_API_KEY=sk-ant-...
 ```
 
 ### 3. Install Dependencies
@@ -49,7 +41,6 @@ Required packages:
 - langchain
 - langchain-community
 - langchain-openai
-- langchain-anthropic
 - chromadb
 - python-dotenv
 - requests

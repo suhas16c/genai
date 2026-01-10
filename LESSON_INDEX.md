@@ -54,18 +54,15 @@ COMPLETION ✅
 - How language models work
 - Understanding tokens and parameters
 - Your first API calls with OpenAI
-- Using Claude API from Anthropic
 - Understanding temperature and randomness
 
 **Key Code Concepts:**
 - OpenAI client initialization
 - Chat completion API
-- Claude messages API
 - Parameter tuning (temperature, max_tokens)
 
 **What You'll Build:**
 - Call GPT-4o for text generation
-- Call Claude for comparison
 - Experiment with temperature settings
 
 ---
