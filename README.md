@@ -38,14 +38,11 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 
 ### 📚 Lesson 4: Introduction to Prompting and LangChain
 - Prompt engineering best practices
-- Specific vs. vague prompts
-- Role-based prompting
 - Introduction to LangChain framework
 - Building composable chains
 
 ### 📚 Lesson 5: Introduction to FineTuning and RAG
 - Fine-tuning fundamentals
-- Training data preparation (JSONL format)
 - Fine-tuning best practices
 - What is Retrieval-Augmented Generation?
 - Basic RAG architecture
@@ -54,9 +51,7 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 - Chunking strategies and document preparation
 - Embeddings and vector databases
 - Vector search and similarity matching
-- Query expansion techniques
-- Metadata filtering and re-ranking
-- Hierarchical retrieval
+
 
 ### 📚 Lesson 7: Responsible AI in Code
 - Bias, fairness, and transparency
@@ -72,7 +67,7 @@ This course is organized into **separate lesson notebooks** for flexibility and 
 - Combining all course concepts
 - Complete system architecture
 - Input validation → Retrieval → Answer → Audit
-- Production-ready patterns
+
 
 ## Quick Start
 
